@@ -126,6 +126,14 @@ export const Hero = () => {
   );
 };
 
+const calFmt = (d) => d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+const civilCalendar = `https://calendar.google.com/calendar/render?${new URLSearchParams({
+  action: 'TEMPLATE', text: 'Unión civil de Jonathan y Deyanira',
+  dates: `${calFmt(EVENT.civilUnion.date)}/${calFmt(new Date(EVENT.civilUnion.date.getTime() + 2 * 3600000))}`,
+  location: EVENT.civilUnion.place,
+  details: `Ubicación: ${EVENT.civilUnion.mapsUrl}`,
+})}`;
+
 export const Message = () => (
   <section className="relative paper py-28 px-6 overflow-hidden">
     <FloralCorner variant="airy" className="top-0 left-0 w-40 md:w-64 scale-x-[-1] md:hidden" />
@@ -140,7 +148,26 @@ export const Message = () => (
         <ScrollReveal className="space-y-1"><p>David G. Valdez</p><p>Virginia López</p></ScrollReveal>
       </div>
       <GoldDivider />
-      <ScrollReveal><p className="font-display text-2xl md:text-3xl leading-relaxed mb-14" style={{ color: C.wine }}>Queremos compartir contigo la alegría de nuestra unión religiosa</p></ScrollReveal>
+      <ScrollReveal><p className="font-display text-2xl md:text-3xl leading-relaxed mb-14" style={{ color: C.wine }}>Queremos compartir contigo la alegría de nuestra unión civil y religiosa</p></ScrollReveal>
+      <ScrollReveal className="mb-14">
+        <article className="relative border bg-white px-6 pt-12 pb-10 flex flex-col items-center max-w-xl mx-auto" style={{ borderColor: C.gold, boxShadow: '0 16px 45px -28px rgba(69,20,30,.35)' }}>
+          <span className="absolute -top-4 left-1/2 -translate-x-1/2 px-5 py-1 font-display text-sm uppercase tracking-[0.2em] whitespace-nowrap" style={{ background: C.wine, color: C.ivory }}>Primer evento</span>
+          <Building size={36} strokeWidth={1.4} color={C.wine} aria-hidden="true" />
+          <h3 className="font-script text-4xl mt-4" style={{ color: C.wine }}>Unión Civil</h3>
+          <div className="flex items-center gap-5 mt-6 font-display" style={{ color: C.wine }}>
+            <span className="uppercase tracking-[0.2em] text-sm">Lunes</span>
+            <span className="text-5xl font-semibold px-5 border-x" style={{ borderColor: C.gold }}>21</span>
+            <span className="uppercase tracking-[0.2em] text-sm">Dic · 2026</span>
+          </div>
+          <p className="font-display text-xl mt-3">14:00 hrs</p>
+          <p className="font-display text-2xl font-semibold mt-4">{EVENT.civilUnion.place}</p>
+          <div className="flex flex-col sm:flex-row gap-3 mt-7">
+            <a href={EVENT.civilUnion.mapsUrl} target="_blank" rel="noopener noreferrer" className="invite-action border px-5 py-3 font-display text-lg inline-flex justify-center items-center gap-2"><Navigation size={18} />Cómo llegar</a>
+            <a href={civilCalendar} target="_blank" rel="noopener noreferrer" className="invite-action border px-5 py-3 font-display text-lg inline-flex justify-center items-center gap-2"><CalendarPlus size={18} />Agendar</a>
+          </div>
+        </article>
+      </ScrollReveal>
+      <ScrollReveal><p className="font-display italic text-lg md:text-xl mb-6" style={{ color: C.sage }}>Faltan para la ceremonia religiosa</p></ScrollReveal>
       <Countdown />
     </div>
   </section>
@@ -175,10 +202,9 @@ export const Details = () => {
       <div className="max-w-5xl mx-auto text-center">
         <ScrollReveal><h2 id="details-title" className="font-script text-5xl md:text-7xl" style={{ color: C.wine }}>Dónde y cuándo</h2>
         </ScrollReveal>
-        <div className="grid md:grid-cols-2 gap-6 mt-10">
+        <div className="grid md:grid-cols-2 gap-6 mt-10 max-w-4xl mx-auto">
           {[
-            { title: 'Unión Civil', icon: Building, place: EVENT.civilUnion.place, time: 'lunes 21 de diciembre de 2026 a las 2 de la tarde', address: '', href: '' },
-            { title: 'Ceremonia', icon: Church, place: EVENT.ceremonyPlace, time: 'sabado 26 de diciembre de 2026 a las 12:00 hrs', address: '', href: ceremonyMap },
+            { title: 'Ceremonia', icon: Church, place: EVENT.ceremonyPlace, time: 'sábado 26 de diciembre de 2026 · 12:00 hrs', address: '', href: ceremonyMap },
             { title: 'Recepción', icon: MapPin, place: EVENT.receptionLine1, time: EVENT.receptionTime, address: EVENT.receptionLine2, href: EVENT.receptionMapsUrl || mapsUrl },
           ].map(({ title, icon: Icon, place, time, address, href }) => (
             <ScrollReveal key={title} className="h-full"><article className="relative border bg-white px-6 py-10 flex flex-col items-center" style={{ borderColor: C.gold }}>

@@ -1,0 +1,44 @@
+{
+  "columnas": [
+    {
+      "id": "pendiente",
+      "titulo": "Pendiente",
+      "tarjetas": []
+    },
+    {
+      "id": "en-curso",
+      "titulo": "En curso",
+      "tarjetas": []
+    },
+    {
+      "id": "hecho",
+      "titulo": "Hecho",
+      "tarjetas": [
+        {
+          "id": "civil-arriba-1",
+          "titulo": "Mover tarjeta de Boda Civil arriba del contador",
+          "descripcion": "Poner primero la boda civil, sobre el contador de días, con su ubicación.\n\n- [x] Mover la tarjeta de Unión Civil arriba del contador\n- [x] Agregar liga de Maps de la boda civil\n- [x] Quitarla de \"Dónde y cuándo\" para no duplicarla\n\n**Resultado:** src/components/Sections.jsx (sección Message) y src/config.js (civilUnion.mapsUrl). Build verificado.",
+          "etiquetas": [
+            "Claude"
+          ],
+          "creada": "2026-12-07T05:10:32Z",
+          "actualizada": "2026-12-07T05:10:32Z",
+          "movida": "2026-12-07T05:10:32Z"
+        },
+        {
+          "id": "ajustes-diseno-1",
+          "titulo": "Próximos ajustes de diseño de la invitación",
+          "descripcion": "Mejoras de diseño sugeridas (pendientes, no aplicadas):\n\n- [] Destacar la tarjeta de Unión Civil como \"primer evento\" (etiqueta o fecha grande tipo calendario)\n- [x] Ajustar el texto \"Queremos compartir contigo la alegría de nuestra unión religiosa\" para que acompañe también la boda civil\n- [x] Rebalancear la cuadrícula de \"Dónde y cuándo\" ahora que tiene 2 tarjetas (Ceremonia y Recepción)\n- [ ] Agregar ligas de Maps reales a Ceremonia y Recepción (hoy son búsquedas genéricas)\n- [x] Unificar formato de horas (\"2 de la tarde\" vs \"12:00 hrs\") y corregir \"sabado\" → \"sábado\"\n- [x] Agregar botón de calendario para la boda civil (21 dic)\n- ~~Llenar hora de recepción, código de vestimenta y WhatsApp~~ (descartado por el usuario)\n\n**Resultado:** src/components/Sections.jsx — tarjeta civil con insignia «Primer evento», fecha tipo calendario y botón «Agendar»; frase «unión civil y religiosa» y leyenda «Faltan para la ceremonia religiosa» sobre el contador; cuadrícula de 2 tarjetas centrada; horas en formato «· HH:MM hrs» y «sábado» corregido. Build verificado.\n\n**Falta:** ligas reales de Maps de Ceremonia y Recepción (el usuario debe compartirlas).",
+          "etiquetas": [
+            "Claude",
+            "Diseño"
+          ],
+          "creada": "2026-12-07T05:10:32Z",
+          "actualizada": "2026-12-07T05:18:02Z",
+          "movida": "2026-12-07T05:18:02Z"
+        }
+      ]
+    }
+  ],
+  "historico": []
+}

@@ -1,0 +1,4 @@
+{
+  "src/config.js": "Datos del evento (fechas, lugares, ligas de Maps; civilUnion incluye la ubicación de la boda civil) y paleta de colores.",
+  "src/components/Sections.jsx": "Secciones de la invitación: Hero, foto, Message (versículo, padres, tarjeta de Unión Civil y contador), Details (Ceremonia y Recepción, calendario) y Closing."
+}

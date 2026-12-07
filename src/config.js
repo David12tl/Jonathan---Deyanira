@@ -12,6 +12,7 @@ export const EVENT = {
   civilUnion: {
     date: new Date('2026-12-21T14:00:00-06:00'),
     place: 'Salón "Los Girasoles" Av. Madero entre calles Zaragoza & Justo Sierra',
+    mapsUrl: 'https://maps.app.goo.gl/yEVozzkApdZSRvqg7',
   },
 };
 

@@ -1,0 +1,273 @@
+{
+  "nota": "Lo genera Kongtexto cada vez que cambian los archivos del proyecto. No lo edites: describe estos archivos en .forja/mapa.json (skill mapa-del-proyecto) y la lista se vacía sola.",
+  "error": "mapa.json no tiene el objeto \"archivos\".",
+  "total": {
+    "nuevos": 52,
+    "modificados": 0,
+    "eliminados": 0
+  },
+  "nuevos": [
+    {
+      "ruta": "dist/assets/index-CgqNGvWb.css",
+      "tam": 13180,
+      "modificado": "2026-12-07T05:17:55.829Z"
+    },
+    {
+      "ruta": "dist/assets/index-EUAVEGL4.js",
+      "tam": 408284,
+      "modificado": "2026-12-07T05:17:55.828Z"
+    },
+    {
+      "ruta": "dist/music/Vamos bien- Majo y Dan (video oficial).mp3",
+      "tam": 3215642,
+      "modificado": "2026-11-22T03:39:55.719Z"
+    },
+    {
+      "ruta": "dist/favicon.svg",
+      "tam": 1107,
+      "modificado": "2026-10-27T04:13:28.771Z"
+    },
+    {
+      "ruta": "dist/flor_2.png",
+      "tam": 113180,
+      "modificado": "2026-10-27T03:05:05.820Z"
+    },
+    {
+      "ruta": "dist/flor_3.png",
+      "tam": 233064,
+      "modificado": "2026-10-27T03:05:05.833Z"
+    },
+    {
+      "ruta": "dist/flor.png",
+      "tam": 162395,
+      "modificado": "2026-10-27T03:05:05.803Z"
+    },
+    {
+      "ruta": "dist/icons.svg",
+      "tam": 5031,
+      "modificado": "2026-10-26T23:53:34.986Z"
+    },
+    {
+      "ruta": "dist/Image.jpeg",
+      "tam": 136971,
+      "modificado": "2026-10-27T01:18:48.495Z"
+    },
+    {
+      "ruta": "dist/index.html",
+      "tam": 463,
+      "modificado": "2026-12-07T05:17:55.830Z"
+    },
+    {
+      "ruta": "dist/Reporte_Unidades_Academicas_1794354247972.csv",
+      "tam": 247,
+      "modificado": "2026-11-10T23:44:13.129Z"
+    },
+    {
+      "ruta": "dist/tallo_2.png",
+      "tam": 112477,
+      "modificado": "2026-10-27T03:05:05.874Z"
+    },
+    {
+      "ruta": "dist/tallo_3.png",
+      "tam": 103250,
+      "modificado": "2026-10-27T03:05:05.893Z"
+    },
+    {
+      "ruta": "dist/tallo.png",
+      "tam": 202401,
+      "modificado": "2026-10-27T03:05:05.863Z"
+    },
+    {
+      "ruta": "dist/tokens_canje.csv",
+      "tam": 127790,
+      "modificado": "2026-11-10T23:48:41.050Z"
+    },
+    {
+      "ruta": "public/music/Vamos bien- Majo y Dan (video oficial).mp3",
+      "tam": 3215642,
+      "modificado": "2026-11-22T03:39:55.719Z"
+    },
+    {
+      "ruta": "public/favicon.svg",
+      "tam": 1107,
+      "modificado": "2026-10-27T04:13:28.771Z"
+    },
+    {
+      "ruta": "public/flor_2.png",
+      "tam": 113180,
+      "modificado": "2026-10-27T03:05:05.820Z"
+    },
+    {
+      "ruta": "public/flor_3.png",
+      "tam": 233064,
+      "modificado": "2026-10-27T03:05:05.833Z"
+    },
+    {
+      "ruta": "public/flor.png",
+      "tam": 162395,
+      "modificado": "2026-10-27T03:05:05.803Z"
+    },
+    {
+      "ruta": "public/icons.svg",
+      "tam": 5031,
+      "modificado": "2026-10-26T23:53:34.986Z"
+    },
+    {
+      "ruta": "public/Image.jpeg",
+      "tam": 136971,
+      "modificado": "2026-10-27T01:18:48.495Z"
+    },
+    {
+      "ruta": "public/Reporte_Unidades_Academicas_1794354247972.csv",
+      "tam": 247,
+      "modificado": "2026-11-10T23:44:13.129Z"
+    },
+    {
+      "ruta": "public/tallo_2.png",
+      "tam": 112477,
+      "modificado": "2026-10-27T03:05:05.874Z"
+    },
+    {
+      "ruta": "public/tallo_3.png",
+      "tam": 103250,
+      "modificado": "2026-10-27T03:05:05.893Z"
+    },
+    {
+      "ruta": "public/tallo.png",
+      "tam": 202401,
+      "modificado": "2026-10-27T03:05:05.863Z"
+    },
+    {
+      "ruta": "public/tokens_canje.csv",
+      "tam": 127790,
+      "modificado": "2026-11-10T23:48:41.050Z"
+    },
+    {
+      "ruta": "src/assets/hero.png",
+      "tam": 13057,
+      "modificado": "2026-10-26T23:53:34.875Z"
+    },
+    {
+      "ruta": "src/assets/react.svg",
+      "tam": 4126,
+      "modificado": "2026-10-26T23:53:35.028Z"
+    },
+    {
+      "ruta": "src/assets/vite.svg",
+      "tam": 8709,
+      "modificado": "2026-10-26T23:53:35.067Z"
+    },
+    {
+      "ruta": "src/components/AudioPlayer.jsx",
+      "tam": 4409,
+      "modificado": "2026-11-22T04:36:52.014Z"
+    },
+    {
+      "ruta": "src/components/Sections.jsx",
+      "tam": 22560,
+      "modificado": "2026-12-07T05:17:49.841Z"
+    },
+    {
+      "ruta": "src/components/UI.jsx",
+      "tam": 8718,
+      "modificado": "2026-10-27T02:04:29.126Z"
+    },
+    {
+      "ruta": "src/App.css",
+      "tam": 2891,
+      "modificado": "2026-10-26T23:53:34.603Z"
+    },
+    {
+      "ruta": "src/App.jsx",
+      "tam": 1205,
+      "modificado": "2026-11-22T04:37:01.112Z"
+    },
+    {
+      "ruta": "src/config.js",
+      "tam": 834,
+      "modificado": "2026-12-07T05:10:03.613Z"
+    },
+    {
+      "ruta": "src/index.css",
+      "tam": 60,
+      "modificado": "2026-10-27T01:28:49.878Z"
+    },
+    {
+      "ruta": "src/main.jsx",
+      "tam": 229,
+      "modificado": "2026-10-26T23:53:34.819Z"
+    },
+    {
+      "ruta": "church_result.txt",
+      "tam": 172064,
+      "modificado": "2026-11-22T04:01:10.632Z"
+    },
+    {
+      "ruta": "dev-err.txt",
+      "tam": 0,
+      "modificado": "2026-10-27T01:07:14.143Z"
+    },
+    {
+      "ruta": "dev-error.txt",
+      "tam": 0,
+      "modificado": "2026-10-27T01:05:46.715Z"
+    },
+    {
+      "ruta": "dev-out.txt",
+      "tam": 445,
+      "modificado": "2026-10-27T01:08:08.564Z"
+    },
+    {
+      "ruta": "dev-output.txt",
+      "tam": 0,
+      "modificado": "2026-10-27T01:05:46.714Z"
+    },
+    {
+      "ruta": "error.json",
+      "tam": 0,
+      "modificado": "2026-11-22T04:02:21.308Z"
+    },
+    {
+      "ruta": "eslint.config.js",
+      "tam": 568,
+      "modificado": "2026-10-27T00:04:49.467Z"
+    },
+    {
+      "ruta": "index.html",
+      "tam": 365,
+      "modificado": "2026-10-27T00:04:49.445Z"
+    },
+    {
+      "ruta": "package-lock.json",
+      "tam": 117306,
+      "modificado": "2026-10-27T00:57:28.868Z"
+    },
+    {
+      "ruta": "package.json",
+      "tam": 833,
+      "modificado": "2026-10-27T00:57:28.684Z"
+    },
+    {
+      "ruta": "postcss.config.js",
+      "tam": 84,
+      "modificado": "2026-10-27T00:56:07.314Z"
+    },
+    {
+      "ruta": "README.md",
+      "tam": 1027,
+      "modificado": "2026-10-27T00:04:49.471Z"
+    },
+    {
+      "ruta": "tailwind.config.js",
+      "tam": 191,
+      "modificado": "2026-10-27T00:56:05.346Z"
+    },
+    {
+      "ruta": "vite.config.js",
+      "tam": 161,
+      "modificado": "2026-10-26T23:53:34.713Z"
+    }
+  ],
+  "modificados": [],
+  "eliminados": []
+}
